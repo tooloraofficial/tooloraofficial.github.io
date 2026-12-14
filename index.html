@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free, simple online tools for images, text and everyday calculations.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Toolora — Free Online Tools</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Toolora home"><span class="brand-mark">T</span> Toolora<span class="brand-dot">.</span></a>
+    <nav><a href="#tools">Tools</a><a href="#about">About</a></nav>
+    <a class="top-cta" href="#tools">Explore tools <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> YOUR EVERYDAY DIGITAL TOOLKIT</div>
+      <h1>Simple tools.<br><span>More possibilities.</span></h1>
+      <p class="hero-copy">Free, useful tools to make everyday digital tasks faster. No account required.</p>
+      <form class="search-wrap" id="search-form" role="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search for a tool..." aria-label="Search tools">
+        <button type="submit">Search</button>
+      </form>
+      <div class="hero-meta"><span>✦ Free to use</span><span>⌁ Works in your browser</span><span>◈ No sign-up</span></div>
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow muted">THE TOOLBOX</div><h2>Find the right tool</h2><p>Pick a tool and get straight to work.</p></div>
+        <span class="tool-count" id="tool-count">11 tools</span>
+      </div>
+      <div class="filters" id="filters" aria-label="Filter tools">
+        <button class="filter active" data-filter="All">All tools</button>
+        <button class="filter" data-filter="Images">Images</button>
+        <button class="filter" data-filter="Text">Text</button>
+        <button class="filter" data-filter="Calculators">Calculators</button>
+        <button class="filter" data-filter="Developer">Developer</button>
+      </div>
+      <div class="tool-grid" id="tool-grid">
+        <article class="tool-card" data-category="Images" data-name="Image Compressor">
+          <div class="tool-icon purple">▧</div><div class="card-tag">IMAGES</div>
+          <h3>Image Compressor</h3><p>Reduce JPG, PNG and WebP image file sizes in your browser.</p>
+          <button class="open-tool" data-tool="image-compressor">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Images" data-name="Image Resizer">
+          <div class="tool-icon blue">⤢</div><div class="card-tag">IMAGES</div>
+          <h3>Image Resizer</h3><p>Resize an image to the width and height you need.</p>
+          <button class="open-tool" data-tool="image-resizer">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Images" data-name="Image Cropper">
+          <div class="tool-icon cyan">⌗</div><div class="card-tag">IMAGES · NEW</div>
+          <h3>Image Cropper</h3><p>Crop an image using custom pixel coordinates and dimensions.</p>
+          <button class="open-tool" data-tool="image-cropper">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Images" data-name="Image Rotator Flipper">
+          <div class="tool-icon orange">⟳</div><div class="card-tag">IMAGES · NEW</div>
+          <h3>Rotate &amp; Flip</h3><p>Rotate images by 90-degree steps or flip them horizontally and vertically.</p>
+          <button class="open-tool" data-tool="image-rotate">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Images" data-name="Image Format Converter">
+          <div class="tool-icon violet">⇄</div><div class="card-tag">IMAGES · NEW</div>
+          <h3>Image Format Converter</h3><p>Convert supported images to PNG, JPEG or WebP.</p>
+          <button class="open-tool" data-tool="image-convert">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Text" data-name="Word Counter">
+          <div class="tool-icon green">¶</div><div class="card-tag">TEXT</div>
+          <h3>Word Counter</h3><p>Count words, characters, sentences and reading time.</p>
+          <button class="open-tool" data-tool="word-counter">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Text" data-name="Case Converter">
+          <div class="tool-icon orange">Aa</div><div class="card-tag">TEXT</div>
+          <h3>Case Converter</h3><p>Switch text between uppercase, lowercase and title case.</p>
+          <button class="open-tool" data-tool="case-converter">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Calculators" data-name="Percentage Calculator">
+          <div class="tool-icon pink">％</div><div class="card-tag">CALCULATORS</div>
+          <h3>Percentage Calculator</h3><p>Find a percentage of a number in seconds.</p>
+          <button class="open-tool" data-tool="percentage">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Calculators" data-name="Discount Calculator">
+          <div class="tool-icon yellow">％</div><div class="card-tag">CALCULATORS</div>
+          <h3>Discount Calculator</h3><p>Calculate a sale price and how much you save.</p>
+          <button class="open-tool" data-tool="discount">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Developer" data-name="JSON Formatter">
+          <div class="tool-icon cyan">{ }</div><div class="card-tag">DEVELOPER</div>
+          <h3>JSON Formatter</h3><p>Format and validate JSON data with readable indentation.</p>
+          <button class="open-tool" data-tool="json">Open tool <span>→</span></button>
+        </article>
+        <article class="tool-card" data-category="Developer" data-name="Base64 Encoder Decoder">
+          <div class="tool-icon violet">⇄</div><div class="card-tag">DEVELOPER</div>
+          <h3>Base64 Converter</h3><p>Encode text to Base64 or decode Base64 back to text.</p>
+          <button class="open-tool" data-tool="base64">Open tool <span>→</span></button>
+        </article>
+      </div>
+      <div class="empty-state" id="empty-state" hidden>No tools found. Try another search.</div>
+    </section>
+
+    <section class="why" id="about">
+      <div><div class="eyebrow muted">WHY TOOLORA</div><h2>Useful by design.</h2><p>We’re building a growing collection of practical utilities that are simple to use and accessible from anywhere.</p></div>
+      <div class="why-points">
+        <div><span>✦</span><section><h3>Simple experience</h3><p>Clear tools without unnecessary steps.</p></section></div>
+        <div><span>◈</span><section><h3>Browser-based</h3><p>These first tools run locally in your browser.</p></section></div>
+        <div><span>↗</span><section><h3>Always growing</h3><p>More useful tools and improvements can be added over time.</p></section></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">T</span> Toolora<span class="brand-dot">.</span></a><p>Free tools for everyday tasks.</p><span>© <span id="year"></span> Toolora. Built to be useful.</span></footer>
+
+  <dialog id="tool-dialog" class="tool-dialog">
+    <div class="dialog-head"><div><span class="eyebrow muted" id="dialog-category">TOOL</span><h2 id="dialog-title">Tool</h2></div><button class="close-dialog" id="close-dialog" aria-label="Close">×</button></div>
+    <div id="tool-content" class="tool-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
